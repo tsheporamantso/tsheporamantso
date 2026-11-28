@@ -12,7 +12,7 @@ const techStack = {
   backend:  ["Node.js", "Express", "Ruby on Rails", "Prisma"],
   database: ["MongoDB", "PostgreSQL", "Supabase"],
   tools:    ["Git flow", "RTL", "Capybara", "RSpec Rails", "Shoulda Matcher", "FactoryBot", "Conventional Commit"],
-  ai:       ["OpenCode"],
+  ai:       ["OpenCode", "CODEX"],
 };
 ```
 ---
