@@ -1,34 +1,31 @@
-### Hi, I'm Gladwin 
+### Hi, I'm Gladwin
 
-I'm a full-stack web developer who enjoys building things that are both functional and well-crafted — from clean APIs to polished UIs.
+I'm a Ruby on Rails developer focused on building reliable, maintainable web applications — from database design and API development to full-stack implementation.
 
 ---
 
 **What I work with**
 
-```
-const techStack = {
-  frontend: ["Ruby on Rails", React", "Redux Toolkit", "TypeScript", "JavaScript", "Next.js"],
-  backend:  ["Node.js", "Express", "Ruby on Rails", "Prisma"],
-  database: ["MongoDB", "PostgreSQL", "Supabase"],
-  tools:    ["Git flow", "RTL", "Capybara", "RSpec Rails", "Shoulda Matcher", "FactoryBot", "Conventional Commit"],
-  ai:       ["OpenCode", "CODEX"],
-};
-```
+- **Backend:** Ruby on Rails, Ruby, Node.js
+- **Frontend:** React, TypeScript, JavaScript
+- **Database:** PostgreSQL, MongoDB
+- **Testing:** RSpec, FactoryBot, Capybara
+- **Tools:** Git, Docker, GitHub Actions
+
+---
+
+**Currently**
+
+- 🔭 Building full-stack applications with Ruby on Rails, PostgreSQL and React
+- 🌱 Deepening my understanding of Rails architecture, automated testing and application design
+- 💡 Interested in building well-structured applications that solve real-world problems
+
 ---
 
 **Education**
 
-```
-Microverse — Full Stack Web Development
+Microverse — Full Stack Web Development  
 University of Johannesburg — BCom Accounting & Business Management
-```
----
-
-**Currently**
-- 🔭 Building full-stack projects end-to-end — from database design to deployment
-- 🌱 Learning LangChain.js to go deeper into agentic and generative AI patterns
-- 💡 Recently shipped an AI shopping assistant (agent loop + tool calling) on a Next.js/Prisma e-commerce app
 
 ---
 
