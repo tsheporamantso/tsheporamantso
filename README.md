@@ -7,7 +7,7 @@ I'm a Ruby on Rails developer focused on building reliable, maintainable web app
 **What I work with**
 
 - **Backend:** Ruby on Rails, Ruby, Node.js
-- **Frontend:** React, TypeScript, JavaScript
+- **Frontend:** React, React Native (Expo), TypeScript, JavaScript
 - **Database:** PostgreSQL, MongoDB
 - **Testing:** RSpec, FactoryBot, Capybara
 - **Tools:** Git, Docker, GitHub Actions
